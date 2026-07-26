@@ -2,7 +2,7 @@
 
 > An end-to-end data analytics and predictive modeling framework designed to eliminate stockouts, streamline stock replenishment, and optimize supply distribution in healthcare environments.
 
-![Project Banner](src/utils/ee.jpeg)
+
 
 ---
 
